@@ -1,0 +1,132 @@
+{
+  "availableTeams": [
+    {
+      "name": "Duke",
+      "seed": 1,
+      "latestResult": "won",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-20T18:00:00.000Z"
+    },
+    {
+      "name": "Houston",
+      "seed": 1,
+      "latestResult": "won",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-20T18:00:00.000Z"
+    },
+    {
+      "name": "Kansas",
+      "seed": 5,
+      "latestResult": "pending",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-21T18:00:00.000Z"
+    },
+    {
+      "name": "Purdue",
+      "seed": 4,
+      "latestResult": "pending",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-21T20:00:00.000Z"
+    }
+  ],
+  "teamStatus": {
+    "Duke": {
+      "seed": 1,
+      "latestResult": "won",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-20T18:00:00.000Z",
+      "stillAlive": true
+    },
+    "Houston": {
+      "seed": 1,
+      "latestResult": "won",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-20T18:00:00.000Z",
+      "stillAlive": true
+    },
+    "Kansas": {
+      "seed": 5,
+      "latestResult": "pending",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-21T18:00:00.000Z",
+      "stillAlive": true
+    },
+    "Purdue": {
+      "seed": 4,
+      "latestResult": "pending",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-21T20:00:00.000Z",
+      "stillAlive": true
+    },
+    "SIU Edwardsville": {
+      "seed": 16,
+      "latestResult": "lost",
+      "latestRound": "First Round",
+      "latestGameDate": "2026-03-20T18:00:00.000Z",
+      "stillAlive": false
+    }
+  },
+  "games": [
+    {
+      "id": "game-1",
+      "date": "2026-03-20T18:00:00.000Z",
+      "round": "First Round",
+      "region": "Midwest",
+      "status": "final",
+      "label": "Duke vs. SIU Edwardsville",
+      "away": {
+        "name": "SIU Edwardsville",
+        "seed": 16,
+        "score": 58,
+        "outcome": "lost"
+      },
+      "home": {
+        "name": "Duke",
+        "seed": 1,
+        "score": 83,
+        "outcome": "won"
+      }
+    },
+    {
+      "id": "game-2",
+      "date": "2026-03-20T18:00:00.000Z",
+      "round": "First Round",
+      "region": "South",
+      "status": "final",
+      "label": "Houston vs. Bryant",
+      "away": {
+        "name": "Bryant",
+        "seed": 16,
+        "score": 61,
+        "outcome": "lost"
+      },
+      "home": {
+        "name": "Houston",
+        "seed": 1,
+        "score": 82,
+        "outcome": "won"
+      }
+    },
+    {
+      "id": "game-3",
+      "date": "2026-03-21T18:00:00.000Z",
+      "round": "First Round",
+      "region": "West",
+      "status": "scheduled",
+      "label": "Kansas vs. Drake",
+      "away": {
+        "name": "Drake",
+        "seed": 12,
+        "score": null,
+        "outcome": "pending"
+      },
+      "home": {
+        "name": "Kansas",
+        "seed": 5,
+        "score": null,
+        "outcome": "pending"
+      }
+    }
+  ],
+  "updatedAt": "2026-03-20T20:00:00.000Z"
+}
