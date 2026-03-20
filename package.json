@@ -1,0 +1,10 @@
+{
+  "name": "mm-survivor-pool-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "March Madness survivor pool tracker powered by NCAA tournament data.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

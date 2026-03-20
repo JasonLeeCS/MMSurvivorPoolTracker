@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>March Madness Survivor Pool Tracker</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Official NCAA-powered survivor pool board</p>
+        <h1>March Madness Survivor Pool Tracker</h1>
+        <p class="hero-copy">
+          Track live survivor entries, buy-backs, and every entrant's history with team choices that stay in sync with the latest NCAA men's tournament scoreboard.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="refresh-data" class="secondary-button">Refresh NCAA data</button>
+        <button id="jump-master-list" class="primary-button">Open master list</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel entry-panel">
+        <div class="panel-heading">
+          <h2>Enter survivor picks</h2>
+          <p>Create one or more picks, then preview them on the right before submitting.</p>
+        </div>
+
+        <div class="status-banner" id="data-status">Loading the latest official NCAA tournament teams…</div>
+
+        <form id="entry-form" class="entry-form">
+          <label>
+            Entrant name
+            <input id="entrant-name" name="entrantName" type="text" placeholder="Taylor Smith" required />
+          </label>
+
+          <label>
+            Team still alive in the tournament
+            <select id="team-select" name="team" required>
+              <option value="">Loading teams…</option>
+            </select>
+          </label>
+
+          <div class="inline-fields">
+            <label class="checkbox-row">
+              <input id="buy-back" name="buyBack" type="checkbox" />
+              <span>Mark this entry as a buy back</span>
+            </label>
+            <button type="button" id="add-pick" class="secondary-button">Add pick to preview</button>
+          </div>
+        </form>
+
+        <section class="panel sub-panel">
+          <div class="panel-heading small-gap">
+            <h3>Live available teams</h3>
+            <p>Only teams that have not been eliminated appear here.</p>
+          </div>
+          <div id="team-options" class="team-grid"></div>
+        </section>
+      </section>
+
+      <aside class="panel preview-panel">
+        <div class="panel-heading">
+          <h2>Preview & submit</h2>
+          <p>Review the picks that will be attached to the current entrant.</p>
+        </div>
+
+        <div id="duplicate-warning" class="status-banner warning hidden"></div>
+        <div id="preview-empty" class="empty-state">No picks added yet.</div>
+        <ul id="preview-list" class="preview-list"></ul>
+
+        <button id="submit-entry" class="primary-button submit-button" disabled>Submit picks</button>
+      </aside>
+    </main>
+
+    <section id="master-list" class="panel master-list-panel">
+      <div class="panel-heading">
+        <h2>Master list</h2>
+        <p>All survivor picks are grouped by entrant and automatically color-coded by live tournament results.</p>
+      </div>
+      <div id="master-list-empty" class="empty-state">No entries submitted yet.</div>
+      <div id="master-list-groups" class="master-groups"></div>
+    </section>
+
+    <template id="preview-item-template">
+      <li class="preview-item">
+        <div>
+          <strong class="preview-team"></strong>
+          <p class="preview-meta"></p>
+        </div>
+        <button type="button" class="ghost-button remove-pick">Remove</button>
+      </li>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
